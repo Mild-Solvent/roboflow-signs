@@ -1,0 +1,17 @@
+names:
+- '1'
+- Board
+- Reserved Parking
+- Right arrow
+- Traffic light
+- Traffic sign
+nc: 6
+roboflow:
+  license: CC BY 4.0
+  project: znacky-e9wsc
+  url: https://universe.roboflow.com/dav-development/znacky-e9wsc/dataset/1
+  version: 1
+  workspace: dav-development
+test: ../test/images
+train: ../train/images
+val: ../valid/images
